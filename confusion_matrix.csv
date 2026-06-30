@@ -1,0 +1,9 @@
+Label,Count,Type,Color
+"Correctly predicted
+""will NOT accept""",375,True Negative,Good
+"Correctly predicted
+""WILL accept""",23,True Positive,Good
+"Said ""will accept""
+but they did not",6,False Positive,Warning
+"Said ""won't accept""
+but they actually did",44,False Negative,Bad
